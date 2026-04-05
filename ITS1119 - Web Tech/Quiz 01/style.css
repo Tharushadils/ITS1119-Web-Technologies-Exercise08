@@ -1,0 +1,60 @@
+body {
+    background-color: gainsboro; 
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+
+
+.title {
+    color: red; 
+    font-size: 50px;
+    margin-bottom: 100px;
+   
+}
+
+.que-container {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    margin-right: 25px;
+}
+
+.item img {
+    width: 100px; 
+}
+
+.label {
+    font-size: 24px;
+    font-weight: bold;
+    color: green; 
+    margin-left: 10px;
+}
+
+.house img {
+    width: 200px;
+    margin-left: 30px;
+}
+
+.floor {
+    width: 80%;
+    height: 2px;
+    background-color: gray;
+    margin: 0 auto;
+}
+
+.controls {
+
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px 25px;
+    margin: 0 10px;
+    cursor: pointer;
+}
